@@ -1,0 +1,15 @@
+Medical science utilizes these two principles in the
+following way. A transducer (sometimes called a probe)
+containing piezoelectric crystals sends a series of short
+sound pulses into the body and pauses between each
+pulse to listen for the returning sounds. The machine
+then determines the direction and depth of each returning
+sound and coverts this into a point of light on a television
+monitor. Thousands of these pulses are computed and
+displayed every second to produce an image of the organ
+being studied. The image allows the doctor to see the
+organ functioning in real time.
+The newest addition to this test is the addition of
+color. Adding color to the image shows the direction and
+rate of blood flow more clearly.
+During a Doppler ultrasonography procedure the

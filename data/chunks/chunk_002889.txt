@@ -1,0 +1,18 @@
+Dialyzer—An artificial kidney usually composed
+of hollow fiber that is used in hemodialysis to
+eliminate waste products from the blood and
+remove excess fluids from the bloodstream.
+Erythropoietin—A hormone produced by the kid-
+neys that stimulates the production of red blood
+cells by bone marrow.
+ESRD—End-stage renal disease; chronic or perma-
+nent kidney failure.
+Extracorporeal circuit (ECC) —The path the
+hemodialysis patient’s blood takes outside of the
+body. It typically consists of plastic tubing, a
+hemodialysis machine, and a dialyzer.
+Hematocrit (Hct) level —A measure of red blood
+cells.
+Peritoneum —The abdominal cavity; the peri-
+toneum acts as a blood filter in peritoneal dialysis.
+in the dialysate solution cross the membrane into the

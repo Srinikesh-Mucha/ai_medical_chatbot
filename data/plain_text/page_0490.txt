@@ -1,0 +1,101 @@
+Precautions
+Drugs can interact with other drugs, foods, and bev-
+erages. Interactions can lessen or magnify the desired
+therapeutic effect of a drug, or may cause unwanted or
+unexpected side effects. There are thousands of possible
+drug-to-drug and drug-to-food interactions, and many
+medications and supplements are contraindicated (not
+recommended) under certain conditions or in patients
+with specific diseases and disorders. This is why it is
+imperative that patients always keep their physician fully
+informed about all drugs and dietary supplements
+(including herbal remedies) they are taking.
+Description
+The primary site of drug metabolism is the liver, the
+organ that plays a major role in metabolism, digestion,
+detoxification, and elimination of substances from the
+body. Enzymes in the liver are responsible for chemically
+changing drug components into substances known as
+metabolites. Metabolites are then bound to other sub-
+stances for excretion through the lungs, or bodily fluids
+such as saliva, sweat, breast milk, and urine, or through
+reabsorption by the intestines. The primary mode of
+excretion is through the kidneys.
+The family of liver isoenzymes known as cytochrome
+P-450 are crucial to drug metabolism. These enzymes
+(labeled CYP1A2, CYP2C9, CYP2C19, CYP2D6, and
+CYP3A4) have a catabolic action on substances, breaking
+them down into metabolites. Consequently, they also act to
+lower the concentration of medication in the bloodstream.
+Drug interactions can occur when one drug inhibits
+or induces a P-450 that acts on another drug. An exam-
+ple is nicotine, a drug contained in tobacco, and known
+to induce P-450s. Individuals with liver disease (e.g.,
+cirrhosis ) may also have insufficient levels of P-450
+enzymes. As a result, the concentration of drugs metab-
+olized by these enzymes (e.g., amprenavir and other
+protease inhibitors ) remains high and can build up to
+toxic levels in the bloodstream. In addition, certain
+medications and foods, such as grapefruit juice, can
+inactivate or lessen the metabolic activity of P-450s.
+Changing the drug dosage can alleviate the problem in
+some cases.
+The metabolic rate can vary significantly from per-
+son to person, and drug dosages that work quickly and
+effectively in one individual may not work well for
+another. Factors such as genetics, environment, nutri-
+tion and age also influence drug metabolism; infants
+and elderly patients may have a reduced capacity to
+metabolize certain drugs, and may require adjustments
+in dosage.
+Causes and symptoms
+Drugs that commonly interact with other medica-
+tions include:
+• Diuretics . Diuretics such as hydrochlorothiazide can
+reduce serum potassium and sodium electrolyte levels
+when taken with digoxin and lithium, respectively.
+• Monoamine oxidase inhibitors (MAOIs). MAOI antide-
+pressants can cause convulsions and other serious side
+effects when used with tricyclic antidepressants (e.g.,
+Imipramine, Nortriptyline), selective serotonin reup-
+take inhibitors (SSRIs), or sympathomimetic drugs
+(e.g., amphetamines).
+• Antibiotics . Antibiotics may reduce the efficiency of
+oral contraceptives.
+• Metals. Medications containing metals, such as
+antacids with aluminum additives and iron supple-
+ments, can reduce the absorption of tetracyclines and
+fluoroquinolones.
+• Drugs that inhibit liver enzyme function. Drugs that
+slow drug metabolism include ciprofloxacin, ery-
+thromycin, fluoxetine, nefazodone, paroxetine, and
+ritonavir. The therapeutic effect of other medications
+taken with these drugs may be amplified. Warfarin, a
+blood thinner, should be used with great caution in indi-
+viduals taking these drugs.
+Foods and beverages that may interact with drugs
+include:
+• Grapefruit juice. Grapefruit juice inhibits the metabo-
+lism of many medications, including cyclosporine,
+felodipine, nifedipine, nitrendipine, nisoldipine, carba-
+mazepine, triazolam, and midazolam.
+• Foods and beverages with tyramines. Red wine, malted
+beers, smoked foods (e.g., fish and meats), dried fruits,
+and aged cheeses may contain tyramines, and can cause
+a severe and dangerous elevation in blood pressure
+when taken with MAOI inhibitors (a class of antide-
+pressants).
+• Dairy products. Milk, cream, and other dairy products
+containing calcium can prevention the absorption of
+antibiotics such as tetracycline, doxycycline, and
+ciprofloxacin when they are taken with the drug. In
+addition, whole milk with vitamin D can cause milk-
+alkali syndrome in patients taking aluminum hydroxide
+antacids.
+• Caffeinated beverages. The caffeine contained in cof-
+fee and colas can influence drug metabolism.
+• Alcohol. Alcohol is a central nervous system depressant,
+and should not be taken with other CNS depressants
+GALE ENCYCLOPEDIA OF MEDICINE 2
+1102
+Drug metabolism/interactions

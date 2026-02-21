@@ -1,0 +1,14 @@
+Slight genetic differences, called polymorphisms, give
+rise to two slightly different normal protein forms: sub-
+unit 129 is a “methionine” in one form, but is “valine” in
+the other. A person may have all of one, all of the other,
+or a mixture of the two, depending on their genetic inher-
+itance. Both forms have the normal helical structure, and
+function normally. However, susceptibility to prion con-
+version is influenced by subunit 129: a person with a
+mixture of forms is more resistant to conversion. All the
+cases of vCJD tested have had just methionine at 129.
+Exposure to the infectious agent is, of course, still
+required for disease development. Prion diseases are not
+contagious in the usual sense, and transmission from an
+infected person to another person requires direct inocula-

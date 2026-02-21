@@ -1,0 +1,8 @@
+Procainamide mg/ml Antiarrhythmic 4–8 mg/ml >16
+Propranolol ng/ml Antiarrhythmic 50–100 ng/ml >150
+Quinidine mg/ml Antiarrhytmic 1–4 mg/ml >10
+Theophylline mg/ml Bronchodilator 10–20 mg/ml >20
+Tobramycin mg/ml Antibiotic 4–12 mg/ml** >12
+Valproic acid mg/ml Anticonvulsant 50–100 mg/ml >100
+* Values are laboratory-specific
+**Concentration obtained 30 minutes after the end of a 30–minute infusion.

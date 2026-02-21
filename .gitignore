@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Jupyter
+.ipynb_checkpoints/
+
+# FAISS index files
+vectorstore/
+*.faiss
+*.pkl
+
+# Model checkpoints
+checkpoints/
+runs/
+offload/
+
+# LoRA Weights (DO NOT upload large models)
+falcon3b_lora_medical/
+*.safetensors
+
+# HuggingFace cache
+.cache/
+hf_home/
+
+# OS files
+.DS_Store
+Thumbs.db

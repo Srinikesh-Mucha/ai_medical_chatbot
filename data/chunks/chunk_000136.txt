@@ -1,0 +1,17 @@
+Radiotherapy requires extensive treatment planning
+and imaging. Care must be taken to localize the cancer
+field while attempting to spare destruction of normal tis-
+sue. This requires image monitoring and exact position-
+ing during radiation treatment sessions.
+Chemotherapy usually causes destruction of normal
+cells, and cancer cells can become immune to chemical
+destruction. Side effects and patient tolerance issues are
+typically anticipated and dosages may have to be specifi-
+cally altered. Very few chemotherapeutic agents offer
+curative responses.
+Biological therapies may cause patient toxicity
+resulting in extensive side effects. This can occur since
+the optimal dose may be exceedingly elevated above
+patient tolerance.
+Description
+Surgery

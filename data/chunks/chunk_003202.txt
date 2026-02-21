@@ -1,0 +1,16 @@
+Drug Level* Use Therapeutic Level* Toxic
+Aceteminophen mg/ml Analgesic, antipyretic Depends on use >250
+Amikacin mg/ml Antibiotic 12–25 mg/ml** >25
+Aminophylline ng/ml Bronchodilator 10–20 mg/ml >20
+Amitriptyline ng/ml Antidepressant 120–150 ng/ml >500
+Carbamazepine mg/ml Anticonvulsant 5–12 mg/ml >12
+Chloramphenicol mg/ml Antibiotic 10–20 mg/ml >25
+Digoxin ng/ml Cardiotonic 0.8–2.0 ng/ml >2.4
+Gentamicin Antibiotic 4–12 mg/L >12 mg/L
+Lidocaine Antiarrhythmic 1.5–5.0 mg/ml >5 mg/ml
+Lithium mEq/L Antimanic 0.7–2.0 mEq/L >2.0
+Nortriptyline ng/ml Antidepressant 50–150 ng/ml >500
+Phenobarbital mg/ml Anticonvulsant 10–30 mg/ml >40
+Phenytoin mg/ml Anticonvulsant 7–20 mg/ml >30
+Procainamide mg/ml Antiarrhythmic 4–8 mg/ml >16
+Propranolol ng/ml Antiarrhythmic 50–100 ng/ml >150

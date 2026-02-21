@@ -1,0 +1,14 @@
+from inside the heart chambers. This allows the doctor to
+measure how fast the electrical impulses travel currently
+in the patient’s heart. These measurements are called the
+patient’s baseline measurements. Next, the electrodes are
+positioned to pace: The EP team actually tries to induce
+(sometimes in combination with various heart drugs) the
+arrhythmia that the patient has previously experienced so
+the team can observe it in a controlled environment,
+compare it to the patient’s clinical or spontaneous
+arrhythmia, and decide how to treat it.
+Once the arrhythmia is induced and the team deter-
+mines it can be treated with catheter ablation, cardiac
+mapping is performed to locate precisely the origin and
+route of the abnormal pathway. When this is accom-

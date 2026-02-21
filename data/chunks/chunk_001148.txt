@@ -1,0 +1,15 @@
+Cholesterol test
+Definition
+The cholesterol test is a quantitative analysis of the
+cholesterol levels in a sample of the patient’s blood. Total
+serum cholesterol (TC) is the measurement routinely taken.
+Doctors sometimes order a complete lipoprotein profile to
+better evaluate the risk for atherosclerosis (coronary
+artery disease, or CAD). The full lipoprotein profile also
+includes measurements of triglyceride levels (a chemical
+compound that forms 95% of the fats and oils stored in ani-
+mal or vegetable cells) and lipoproteins (high density and
+low density). Blood fats are also called “lipids.”
+The type of cholesterol in the blood is as important as
+the total quantity. Cholesterol is a fatty substance and can-
+not be dissolved in water. It must combine with a protein

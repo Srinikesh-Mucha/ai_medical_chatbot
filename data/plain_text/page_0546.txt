@@ -1,0 +1,101 @@
+phatemia can cause paralysis, convulsions, and cardiac
+arrest. These symptoms result because the phosphate,
+occurring in elevated levels, complexes with free serum
+calcium, resulting in hypocalcemia. Tests for heart func-
+tion (an electrocardiogram) and parathyroid hormone lev-
+els are used in the diagnosis of hyperphosphatemia.
+Hypophosphatemia occurs if serum phosphorus falls to
+2.0 mg/dL or lower. It often results from a shift of inorgan-
+ic phosphate from the bloodstream to various organs and
+tissues. This shift can be caused by a rise in pH (alkaliza-
+tion) of the bloodstream, which can occur during hyper-
+ventilation, a reaction in various disease states. A shift in
+phosphate to intracellular tissues may draw calcium away
+from the bloodstream via the formation of insoluble calci-
+um phosphate crystals within cells, with consequent
+hypocalcemia. Thus, tests for abnormalities in phosphate
+metabolism also involve tests for serum calcium.
+Bicarbonate metabolism involves several com-
+pounds. When dietary starches, sugars, and fats are bro-
+ken down for energy production, carbon dioxide is creat-
+ed. Much of this carbon dioxide (CO 2) spontaneously
+converts to carbonic acid (H 2CO3), and some of the car-
+bonic acid spontaneously converts to bicarbonate
+(HCO3
+/H11002
+) plus a hydrogen ion (H
++
+). Eventually, almost
+every molecule of carbon dioxide produced in the body,
+whether in the form of carbon dioxide, carbonic acid, or
+bicarbonate, must convert back to carbon dioxide in
+order to leave via the lungs during normal breathing.
+If one holds one’s breath, carbon dioxide cannot
+escape from the lungs, but continues to be generated with-
+in the body. This results in an increase in production of
+carbonic acid. A portion of the carbonic acid breaks apart
+(dissociates), causing an increase in hydrogen ions in the
+plasma, with a resulting acidosis. Tests for serum bicar-
+bonate levels are accompanied by tests for acidosis (pH
+test). Conversely, when one breathes too rapidly (hyper-
+ventilation), the carbon dioxide is drawn off from the
+bloodstream and expelled in the breath at an increased
+rate. This results in an increase in the rate of combination
+of bicarbonate with hydrogen ions, resulting in alkalosis.
+Acidosis and alkalosis can be produced by means other
+than by altering the rate of breathing. The carbonic acid
+and bicarbonate in the bloodstream minimize (or buffer)
+any trend to acidosis or alkalosis. Tests for bicarbonate
+are generally accompanied by tests for blood pH and pos-
+sibly tests for kidney malfunction, abnormal hormone
+function, or gastrointestinal disorders.
+Resources
+BOOKS
+Harrison’s Principles of Internal Medicine. Ed. Anthony S.
+Fauci, et al. New York: McGraw-Hill, 1997.
+Klahr, S. “Acid-base and Fluid and Electrolyte Disorders.” In
+Textbook of Primary Care Medicine, ed. J. Noble. St.
+Louis: Mosby, 1996.
+PERIODICALS
+Fried, L. F., and P. M. Palevsky. “Hyponatremia and hyperna-
+tremia.” Medical Clinics of North America 81 (1997):
+585-609.
+Sutters, M., C. L. Gaboury, and W. M. Bennett. “Severe Hyper-
+phosphatemia and Hypocalcemia: a Dilemma in Patient
+Management.” Journal of the American Society of
+Nephrology 7 (1996): 2056-2061.
+Tom Brody, PhD
+Electromyography
+Definition
+Electromyography (EMG) is an electrical recording
+of muscle activity that aids in the diagnosis of neuromus-
+cular disease.
+Purpose
+Muscles are stimulated by signals from nerve cells
+called motor neurons. This stimulation causes electrical
+activity in the muscle, which in turn causes contraction.
+This electrical activity is detected by a needle electrode
+inserted into the muscle and connected to a recording
+device. Together, the electrode and recorder are called an
+electromyography machine. EMG can determine whether
+a particular muscle is responding appropriately to stimu-
+lation, and whether a muscle remains inactive when not
+stimulated.
+EMG is performed most often to help diagnose dif-
+ferent diseases causing weakness. Although EMG is a
+test of the motor system, it may help identify abnormali-
+ties of nerves or spinal nerve roots that may be associated
+with pain or numbness. Other symptoms for which EMG
+may be useful include numbness, atrophy, stiffness, fas-
+ciculation, cramp, deformity, and spasticity. EMG results
+can help determine whether symptoms are due to a mus-
+cle disease or a neurological disorder, and, when com-
+bined with clinical findings, usually allow a confident
+diagnosis.
+EMG can help diagnose many muscle and nerve dis-
+orders, including:
+• muscular dystrophy
+• congenital myopathies
+• mitochondrial myopathies
+GALE ENCYCLOPEDIA OF MEDICINE 2 1159
+Electromyography

@@ -1,0 +1,94 @@
+the adrenal glands coordinate the production of cortisol.
+After corticotropin-releasing hormone (CRH) is made in
+the hypothalamus, CRH stimulates the pituitary to pro-
+duce adrenocorticotropic hormone (ACTH). The produc-
+tion of ACTH in turn stimulates a part of the adrenal
+glands known as the adrenal cortex to produce cortisol.
+Rising levels of cortisol act as a negative feedback to cur-
+tail further production of CRH and ACTH, thus complet-
+ing an elaborate feedback mechanism.
+There are two methods for evaluating cortisol: blood
+and urine. The most reliable index of cortisol secretion is
+the 24-hour urine sample collection, but when blood lev-
+els are required or requested by the physician, plasma
+cortisol should be measured in the morning and again in
+the afternoon. Cortisol levels normally rise and fall dur-
+ing the day in what is called a diurnal variation, so that
+cortisol is at its highest level between 6–8 A.M. and grad-
+ually falls, reaching its lowest point around midnight.
+One reason for ordering blood cortisol levels versus a 24-
+hour urine collection is that sometimes the earliest sign
+of adrenal malfunction is the loss of this diurnal varia-
+tion, even though the cortisol levels are not yet elevated.
+For example, individuals with Cushing’s syndrome often
+have upper normal plasma cortisol levels in the morning
+and exhibit no decline as the day progresses.
+KEY TERMS
+Addison’s disease—A rare disorder in which symp-
+toms are caused by a deficiency of hydrocortisone
+(cortisol) and aldosterone, two corticosteroid hor-
+mones normally produced by a part of the adrenal
+glands called the adrenal cortex. Symptoms include
+weakness, tiredness, vague abdominal pain, weight
+loss, skin pigmentation and low blood pressure.
+Adrenal glands—A pair of endocrine glands (glands
+that secrete hormones directly into the blood-
+stream) that are located on top of the kidneys.
+Adrenocorticotropic hormone (ACTH) —Also
+called corticotropin, this hormone is produced by
+the pituitary gland to stimulate the adrenal cortex
+to release various corticosteroid hormones.
+Cushing’s syndrome—A hormonal disorder caused
+by an abnormally high level of corticosteroid hor-
+mones that are produced by the adrenal glands. Cor-
+ticosteroid hormones control the body’s use of nutri-
+ents and the excretion of salts and water in the urine.
+Symptoms include high blood sugar levels, a moon
+face, weight gain, and increased blood pressure
+Preparation
+When testing for cortisol levels through the blood, a
+blood specimen is usually collected at 8 A.M. and again at
+4 P.M. It should be noted that normal values may be trans-
+posed in individuals who have worked during the night
+and slept during the day for long periods of time.
+When testing for cortisol level through the urine, a
+24-hour urine sample is collected, refrigerated, and sent
+to the reference laboratory for examination.
+Risks
+Risks for the blood test are minimal, but may
+include slight bleeding from the blood-drawing site,
+fainting or feeling lightheaded after venipuncture, or
+hematoma (blood accumulating under the puncture site).
+Normal results
+Reference ranges for cortisol vary from laboratory to
+laboratory but are usually within the following ranges for
+blood:
+• adults (8 A.M.): 6–28 mg/dL; adults (4 P.M.): 2–12 mg/dL
+• child one to six years (8 A.M.): 3–21 mg/dL; child one
+to six years (4 P.M.): 3–10 mg/dL
+• newborn: 1/24 mg/dL
+Reference ranges for cortisol vary from laboratory to
+laboratory, but are usually within the following ranges
+for 24-hour urine collection:
+• adult: 10–100 mg/24 hours
+• adolescent: 5–55 mg/24 hours
+• child: 2–27 mg/24 hours
+Abnormal results
+Increased levels of cortisol are found in Cushing’s
+syndrome, excess thyroid ( hyperthyroidism ), obesity ,
+ACTH-producing tumors, and high levels of stress.
+Decreased levels of cortisol are found in Addison’s
+disease, conditions of low thyroid, and hypopituitarism,
+in which pituitary activity is diminished.
+Resources
+BOOKS
+Cahill, Mathew. Handbook of Diagnostic Tests.Springhouse,
+PA: Springhouse Corporation, 1995.
+Jacobs, David S., et al. Laboratory Test Handbook.4th ed. New
+York: Lexi-Comp, Inc., 1996.
+Pagana, Kathleen Deska. Mosby’s Manual of Diagnostic and
+Laboratory Tests.St. Louis: Mosby, Inc., 1998.
+Janis O. Flores
+GALE ENCYCLOPEDIA OF MEDICINE 2
+938
+Cortisol tests

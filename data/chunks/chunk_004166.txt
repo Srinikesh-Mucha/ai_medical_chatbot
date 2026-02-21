@@ -1,0 +1,14 @@
+the examiner assigns a ratio based on the smallest line
+they can read. The first number (numerator) of the ratio
+is the distance between the chart and the patient, and the
+second number (denominator) is the distance where a
+person with normal vision would be able to read that
+line. The ratio 20/40 means the patient can see at 20 ft.
+what people with normal vision can see at 40 ft. away.
+When a patient is unable to read any lines on the
+chart, they are moved closer until they can read the line
+with the largest letters. The acuity is still measured the
+same way. A ratio of 5/200 means the person being tested
+can see at 5 ft what a normal person can see 200 ft.
+When a patient can’t read the chart at all, the exam-
+iner may hold up some fingers and ask the patient to

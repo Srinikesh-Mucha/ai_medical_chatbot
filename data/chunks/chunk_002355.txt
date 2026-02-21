@@ -1,0 +1,14 @@
+and prognosis. The system has seven clinical stages based
+on skin involvement (tumor = T), lymph node involvement
+(LN), and presence of visceral metastases (M).
+The first stage, IA, is characterized by plaques cov-
+ering less than 10% of the body (T1) and no visceral
+involvement (M0). Lymph node condition at this stage
+can be uninvolved, reactive to the skin disease, or der-
+matopathic (biopsies showing CTCL involvement) but
+not enlarged (LN0-2). The shorthand expression of this
+stage is therefore T1, LN0-2, M0. The next stage, IB, dif-
+fers from IA in that greater than 10% of the body is cov-
+ered by plaques (T2, LN0-2, M0). Stage IIA occurs with
+any amount of plaques in addition to the ability to pal-
+pate the lymph node and the lymph uninvolved, reactive,

@@ -1,0 +1,16 @@
+The test is widely used because it is noninvasive,
+uses no x rays, and gives excellent images. It is harmless,
+painless, and widely available.
+Description
+Doppler ultrasonography makes use of two different
+principles. The ultrasound principle is this: when a high-
+frequency sound is produced and aimed at a target, it will
+be reflected by its target and the reflected sound can be
+detected back at its origin. In addition, it is known that
+certain crystals (called piezoelectric crystals) produce an
+electrical pulse when vibrated by a returning sound.
+The Doppler principle is simply that sound pitch
+increases as the source moves toward the listener and
+decreases as it moves away.
+Medical science utilizes these two principles in the
+following way. A transducer (sometimes called a probe)

@@ -1,0 +1,13 @@
+light so that images come into focus on the retina. The
+greater the index of refraction of the lens material and the
+greater the difference in the curvature between the two
+surfaces of the lens, the greater the change in direction of
+light that passes through it, and the greater the correction.
+Lenses can be unifocal, with one correction for all
+distances, or they can be correct for more than one dis-
+tance (multifocal). One type of multifocal, the bifocal,
+has an area of the lens (usually at the bottom) that cor-
+rects for nearby objects (about 14 in from the eyes); the
+remainder of the lens corrects for distant objects (about
+20 ft from the eyes). Another type of multifocal, a trifo-
+cal, has an area in-between that corrects for intermedi-

@@ -1,0 +1,88 @@
+• metabolic myopathies
+• myotonias
+• peripheral neuropathies
+• radiculopathies
+• nerve lesions
+• amyotrophic lateral sclerosis
+• polio
+• spinal muscular atrophy
+• guillain-Barré syndrome
+• ataxias
+• myasthenias
+Precautions
+No special precautions are needed for this test.
+Patients with a history of bleeding disorder should con-
+sult with their treating physician before the test. If a mus-
+cle biopsy is planned as part of the diagnostic work-up,
+EMG should not be performed at the same site, as it may
+effect the microscopic appearance of the muscle.
+Description
+During an EMG test, a fine needle is inserted into
+the muscle to be tested. This may cause some discomfort,
+similar to that of an injection. Recordings are made while
+the muscle is at rest, and then during the contraction. The
+person performing the test may move the limb being test-
+ed, and direct the patient to move it with various levels of
+force. The needle may be repositioned in the same mus-
+cle for further recording. Other muscles may be tested as
+well. A typical session lasts from 30–60 minutes.
+A slightly different test, the nerve conduction veloci-
+ty test, is often performed at the same time with the same
+equipment. In this test, stimulating and recording elec-
+trodes are used, and small electrical shocks are applied to
+measure the ability of the nerve to conduct electrical sig-
+nals. This test may cause mild tingling and discomfort
+KEY TERMS
+Motor neurons—Nerve cells that transmit signals
+from the brain or spinal cord to the muscles.
+Motor unit action potentials —Spikes of electrical
+activity recorded during an EMG that reflect the
+number of motor units (motor neurons and the
+muscle fibers they transmit signals to) activated
+when the patient voluntarily contracts a muscle.
+similar to a mild shock from static electricity. Evoked
+potentials may also be performed for additional diagnos-
+tic information. Nerve conduction velocity and evoked
+potential testing are especially helpful when pain or sen-
+sory complaints are more prominent than weakness.
+Preparation
+No special preparation is needed. The doctor super-
+vising and interpreting the test should be given informa-
+tion about the symptoms, medical conditions, suspected
+diagnosis, neuroimaging studies, and other test results.
+Aftercare
+Minor pain and bleeding may continue for several
+hours after the test. The muscle may be tender for a day
+or two.
+Risks
+There are no significant risks to this test, other than
+those associated with any needle insertion (pain, bleed-
+ing, bruising, or infection).
+Normal results
+There should be some brief EMG activity during
+needle insertion. This activity may be increased in dis-
+eases of the nerve and decreased in long-standing muscle
+disorders where muscle tissue is replaced by fibrous tis-
+sue or fat. Muscle tissue normally shows no EMG activi-
+ty when at rest or when moved passively by the examin-
+er. When the patient actively contracts the muscle, spikes
+(motor unit action potentials) should appear on the
+recording screen, reflecting the electrical activity within.
+As the muscle is contracted more forcefully, more groups
+of muscle fibers are recruited or activated, causing more
+EMG activity.
+Abnormal results
+The interpretation of EMG results is not a simple
+matter, requiring analysis of the onset, duration, ampli-
+tude, and other characteristics of the spike patterns.
+Electrical activity at rest is abnormal; the particular
+pattern of firing may indicate denervation (for example, a
+nerve lesion, radiculopathy, or lower motor neuron
+degeneration), myotonia, or inflammatory myopathy.
+Decreases in the amplitude and duration of spikes
+are associated with muscle diseases, which also show
+faster recruitment of other muscle fibers to compensate
+for weakness. Recruitment is reduced in nerve disorders.
+GALE ENCYCLOPEDIA OF MEDICINE 2
+1160
+Electromyography

@@ -1,0 +1,14 @@
+Lung 160,100
+Colon and rectum 56,500
+Breast 43,900
+Prostate 39,200
+Pancreas 28,900
+Lymphoma 26,300
+Leukemia 21,600
+Brain 17,400
+Stomach 13,700
+Liver 13,000
+Esophagus 11,900
+Bladder 12,500
+Kidney 11,600
+Multiple myeloma 11,300

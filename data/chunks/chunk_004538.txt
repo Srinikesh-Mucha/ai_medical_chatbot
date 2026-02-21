@@ -1,0 +1,14 @@
+Laboratory tests for FSP are done on the yellow liq-
+uid portion left over after blood clots (serum). A person’s
+serum is mixed with a substance that binds to FSP. This
+bound complex is measured, and the original amount of
+FSP is determined. Some test methods give an actual
+measurement of FSP; some give a titer, or dilution.
+Methods that provide a titer look for the presence or
+absence of FSP. If the serum is positive for FSP, the
+serum is diluted, or titered, and the test is done again.
+These steps are repeated until the serum is so dilute that
+it no longer gives a positive result. The last dilution that
+gives a positive result is the titer reported.
+The FSP test is covered by insurance when medical-
+ly necessary. Results are usually available within one to

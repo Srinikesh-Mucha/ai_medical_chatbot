@@ -1,0 +1,14 @@
+Special training is required for interpretation of the
+electrocardiogram. To summarize the features used in inter-
+pretations in the simplest manner, the P wave of the electro-
+cardiogram is associated with the contraction of the atria.
+The QRS series of waves, or QRS complex, is associated
+with ventricular contraction, with the T wave coming after
+the contraction. Finally, the P-Q or P-R interval gives a
+value for the time taken for the electrical impulse to travel
+from the atria to the ventricle (normally less than 0.2 sec).
+The cause of dysrhythmia is ectopic beats. Ectopic
+beats are premature heart beats that arise from a site
+other than the sinus node—commonly from the atria,
+atrioventricular node, or the ventricle. When these dys-
+rhythmias are only occasional, they may produce no

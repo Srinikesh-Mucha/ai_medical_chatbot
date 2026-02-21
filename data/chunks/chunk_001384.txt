@@ -1,0 +1,15 @@
+tests a doctor can order to look for indications of specific
+diseases. In addition to blood tests, physicians will com-
+plete a medical history and physical examination. In the
+case of acquired coagulation disorders, information such
+as prior or current diseases and medications will be
+important in determining the cause of the blood disorder.
+• Hemohilia A will be diagnosed with laboratory tests
+detecting presence of clotting factor VIII, factor IX, and
+others, as well as the presence or absence of clotting
+factor inhibitors.
+• Christmas disease will be checked against normal
+bleeding and clotting time, as well as for abnormal
+serum reagents in factor IX deficiency. Other tests of
+prothrombin time and thromboplastic generation may
+also be ordered.

@@ -1,0 +1,14 @@
+repeats present; the higher the number of repeats, the
+greater the chance that the premutation will expand to a
+full mutation in the next generation. All mothers of a child
+with a full mutation are carriers of an FMR-1 gene expan-
+sion. Ninety-nine percent of patients with fragile X syn-
+drome have a CGG expansion, and less than one percent
+have a point mutation or deletion on the FMR1 gene.
+Individuals with fragile X syndrome appear normal
+at birth but their development is delayed. Most boys with
+fragile X syndrome have mental impairment. The severi-
+ty of mental impairment ranges from learning disabilities
+to severe mental retardation. Behavioral problems
+include attention deficit and hyperactivity at a young age.
+Some may show aggressive behavior in adulthood. Short

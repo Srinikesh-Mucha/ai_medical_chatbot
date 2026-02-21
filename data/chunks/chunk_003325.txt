@@ -1,0 +1,14 @@
+chest. Essentially a modified microphone, the transducer
+directs ultrasound waves into the chest. Some of the
+waves get echoed (or reflected) back to the transducer.
+Since different tissues and blood all reflect ultrasound
+waves differently, these sound waves can be translated
+into a meaningful image of the heart, which can be dis-
+played on a monitor or recorded on paper or tape. The
+patient does not feel the sound waves, and the entire pro-
+cedure is painless. In fact, there are no known side effects.
+Occasionally, variations of the echocardiography
+test are used. For example, Doppler echocardiography
+employs a special microphone that allows technicians to
+measure and analyze the direction and speed of blood
+flow through blood vessels and heart valves. This makes

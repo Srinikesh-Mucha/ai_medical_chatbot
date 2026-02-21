@@ -1,0 +1,14 @@
+gives a normal reading when the patient has a heart prob-
+lem or an abnormal reading when the patient does not.
+If the electrocardiogram reveals a problem or is
+inconclusive, the next step is exercise echocardiography
+or nuclear scanning (angiography). Echocardiography,
+cardiac ultrasound, uses sound waves to create an image
+of the heart’s chambers and valves. A technician applies
+gel to a hand-held transducer, then presses it against the
+patient’s chest. The heart’s sound waves are converted
+into an image that can be displayed on a monitor. It does
+not reveal the coronary arteries themselves, but can
+detect abnormalities in heart wall motion caused by coro-
+nary disease. Performed in a cardiology outpatient diag-
+nostic laboratory, the test takes 30–60 minutes.
