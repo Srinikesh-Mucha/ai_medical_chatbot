@@ -15,19 +15,19 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
-# FAISS index files
-vectorstore/
-*.faiss
-*.pkl
+# # FAISS index files
+# vectorstore/
+# *.faiss
+# *.pkl
 
 # Model checkpoints
 checkpoints/
 runs/
 offload/
 
-# LoRA Weights (DO NOT upload large models)
-falcon3b_lora_medical/
-*.safetensors
+# # LoRA Weights (DO NOT upload large models)
+# falcon3b_lora_medical/
+# *.safetensors
 
 # HuggingFace cache
 .cache/
